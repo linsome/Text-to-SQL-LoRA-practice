@@ -1,0 +1,26 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略模型缓存 (Hugging Face 默认下载路径)
+hub/
+models--Qwen--*
+
+# 忽略虚拟环境
+venv/
+.conda/
+.env
+
+# 如果你想上传 LoRA 权重，就不要写下面这行；如果你只想上传纯代码，请取消注释：
+# final_sql_lora_weights/
+
+# 忽略大型数据文件
+*.jsonl
+*.csv
+*.png
+
+# 忽略训练过程中的中间检查点
+qwen2.5-sql-lora/
+
+# 忽略日志和临时文件夹
+runs/
